@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Магазин</h1>
+            <nav>
+                <a>Товары</a>
+                <a class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    Корзина (<span id="cart-count">0</span>)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="filters">
+            <h2>Фильтры</h2>
+            <div class="category-filter">
+                <label for="category">Категория:</label>
+                <select id="category">
+                    <option value="">Все</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h2>Товары</h2>
+            <div id="products-grid" class="products-grid">
+                 
+            </div>
+            
+            <div class="pagination">
+                <button id="prev-btn" disabled>Назад</button>
+                <span id="page-info">Страница 1</span>
+                <button id="next-btn">Вперед</button>
+            </div>
+        </section>
+    </main>
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body">
+
+            </div>
+        </div>
+    </div>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
